@@ -1,4 +1,4 @@
-local GameVersion = "1.0.0"
+local GameVersion = "2.0.0"
 local ScriptEnabled = true
 
 -- Services
